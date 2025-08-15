@@ -1,0 +1,6 @@
+streamlit
+google-cloud-aiplatform 
+pdfplumber 
+pandas 
+openpyxl
+PyPDF2

@@ -1,0 +1,11 @@
+venv/
+ENV/
+env/
+.vemv/
+
+.streamlit/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
